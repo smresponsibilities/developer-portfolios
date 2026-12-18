@@ -14,7 +14,7 @@ This repo can serve as inspiration for your portfolio!
 
 [Developer Portfolios Website](https://6e87v.hatchboxapp.com)
 
-## Current Portfolio Count: 2130
+## Current Portfolio Count: 2140
 
 **Jump to:** [A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i)
 | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s)
@@ -1899,6 +1899,7 @@ This repo can serve as inspiration for your portfolio!
 - [Shiva Raj Paudel](https://shivarajpaudel.com.np)
 - [Shivam Garg](https://shivamgarg82.github.io/Portfolio)
 - [Shivam Kashyap](https://shivampro.vercel.app)
+- [Shivam Mahajan](https://shivammahajan.com/) [Software Developer | Rust, TypeScript & AI/ML]
 - [Shivam Raj](https://shivxmr.netlify.app)
 - [Shivesh Chaturvedi](https://shivesh1606.github.io/portfolio)
 - [Shivram Sambhus](https://shivi.io)
